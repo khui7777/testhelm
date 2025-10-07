@@ -1,0 +1,14 @@
+apiVersion: v1
+entries:
+  testhelm:
+  - apiVersion: v2
+    appVersion: 0.1.0
+    created: "2025-10-07T10:58:18.7000759+08:00"
+    description: Test Helm chart for testHelm microservice
+    digest: 4d948f41c54c965d405c040e5630ccf16395b4fd4bcc6b3d126675bd57beebc7
+    name: testhelm
+    type: application
+    urls:
+    - https://khui7777.github.io/testhelm/testhelm-0.1.0.tgz
+    version: 0.1.0
+generated: "2025-10-07T10:58:18.6970755+08:00"
